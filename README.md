@@ -1,6 +1,7 @@
 # HashTable
 
 Hash Table Fundamentals and Implementation
+Week-1,2,3,4 
 
 ## Problems
 
